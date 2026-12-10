@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<!--
+  배포 위치: app-policy 저장소의  benefits/privacy.html  (나라돈 알리미 — 정부 지원금 맞춤 알림, com.rim.benefits)
+  ⚠️ 앱 이름은 Play 스토어 등록명과 정확히 일치시키세요.
+  ⚠️ 현재 버전은 광고·인앱 결제가 없습니다. AdMob·UMP·광고 제거 결제를 붙이면 1·3·4·6항을 갱신해야 합니다.
+  ⚠️ 실제 게시 전 법률 검토 권장.
+-->
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>나라돈 알리미 — 개인정보처리방침 / Privacy Policy</title>
+<style>
+  body{font-family:"Noto Sans KR","Noto Sans",Roboto,sans-serif;
+       max-width:760px;margin:0 auto;padding:24px 18px;line-height:1.7;color:#1a1a1a}
+  h1{font-size:1.5rem;margin:.2em 0}h2{font-size:1.1rem;margin-top:1.6em}
+  .muted{color:#666;font-size:.9rem}a{color:#1a73e8}
+  ul{padding-left:20px}
+  .toggle{display:flex;gap:8px;margin:8px 0 20px}
+  .toggle button{border:1px solid #ccc;background:#fff;border-radius:20px;
+       padding:6px 16px;cursor:pointer;font-size:.9rem}
+  .toggle button.active{background:#1a73e8;color:#fff;border-color:#1a73e8}
+  section{display:none}section.active{display:block}
+</style>
+</head>
+<body>
+<div class="toggle">
+  <button id="btn-ko" onclick="setLang('ko')">한국어</button>
+  <button id="btn-en" onclick="setLang('en')">English</button>
+</div>
+
+<section id="ko">
+  <h1>개인정보처리방침</h1>
+  <p class="muted">앱: 나라돈 알리미 (Android) · 시행일: 2026년 12월 10일</p>
+  <p>
+    나라돈 알리미(이하 "앱")는 행정안전부가 공공데이터포털에 공개하는 「대한민국 공공서비스(혜택) 정보」를
+    보기 쉽게 정리하고, 이용자가 입력한 조건에 맞는 지원금을 찾아 알려 주는 정보 제공 서비스입니다.
+    앱은 회원가입·로그인이 없으며, 이름·연락처·주민등록번호 등 개인을 식별할 수 있는 정보를 수집하지 않습니다.
+  </p>
+
+  <h2>1. 처리하는 정보</h2>
+  <ul>
+    <li><b>내 조건</b>(출생 연도, 성별, 사는 지역, 가구원 수, 소득 구간, 해당 항목 등)과 <b>저장한 지원금 목록·알림 설정·테마</b>는
+      <b>이 기기 안에만</b> 저장됩니다. 맞춤 판정도 기기 안에서 이루어지며, 이 정보는 서버로 전송되지 않습니다.</li>
+    <li><b>공공데이터 내려받기</b>: 지원금 목록·본문·상세 정보를 개발자가 운영하는 Google Cloud(Firebase) 서버에서 내려받습니다.
+      이때 일반적인 인터넷 통신처럼 IP 주소, 요청 시각, 요청한 지원금 식별번호가 서버 접속 기록에 남을 수 있습니다.
+      이 기록은 서비스 운영·오류 확인 목적에만 쓰이며, 내 조건과 연결되지 않습니다.</li>
+    <li><b>알림</b>: 마감·새 맞춤 지원금 알림은 기기 안에서 하루 한 번 확인해 직접 표시합니다. 푸시 토큰을 발급하거나 서버에 등록하지 않습니다.</li>
+    <li><b>앱 평가</b>: 앱 안에서 Google Play 평가 창을 띄울 수 있으며, 평가 내용은 Google Play가 처리합니다. 앱은 평가 여부나 내용을 알 수 없습니다.</li>
+    <li><b>문의 메일</b>: 이용자가 직접 보낸 메일의 주소와 내용은 답변 목적으로만 사용합니다.</li>
+  </ul>
+
+  <h2>2. 처리 목적 및 법적 근거 (GDPR 제6조)</h2>
+  <ul>
+    <li>서비스 제공(공공데이터 전송) — 계약의 이행 또는 정당한 이익 (제6조 제1항 b호·f호)</li>
+    <li>오류 진단 및 부정 이용 방지 — 정당한 이익 (제6조 제1항 f호)</li>
+    <li>문의 응대 — 이용자의 요청에 따른 처리 (제6조 제1항 b호)</li>
+  </ul>
+
+  <h2>3. 광고 및 결제</h2>
+  <p>현재 버전에는 광고와 인앱 결제가 없습니다. 이후 광고를 도입하면 이 방침을 먼저 갱신하고 시행일을 고지합니다.</p>
+
+  <h2>4. 제3자 서비스 (데이터 수령자)</h2>
+  <ul>
+    <li>Google Firebase / Google Cloud (공공데이터 전송·서버 운영) —
+      <a href="https://firebase.google.com/support/privacy">Firebase 개인정보 및 보안</a></li>
+    <li>Google Play (앱 배포·앱 내 평가) — <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a></li>
+  </ul>
+  <p>위 목적 외에 이용자의 정보를 제3자에게 판매하거나 제공하지 않습니다.</p>
+
+  <h2>5. 국제 데이터 이전</h2>
+  <p>위 제3자(Google)는 데이터를 대한민국 밖(예: 미국)에서 처리할 수 있습니다.
+    이러한 이전은 EU 표준계약조항(SCCs) 등 적법한 보호장치에 따라 이루어집니다.</p>
+
+  <h2>6. 보유 및 삭제</h2>
+  <ul>
+    <li>기기 안의 내 조건·저장 목록·설정: 앱의 "내 조건 수정"으로 바꾸거나, 앱을 삭제하면 함께 삭제됩니다.</li>
+    <li>서버 접속 기록: Google Cloud의 기본 로그 보관 기간(통상 30일) 후 삭제됩니다.</li>
+    <li>문의 메일: 답변 완료 후 지체 없이 삭제합니다.</li>
+  </ul>
+
+  <h2>7. 정보주체의 권리 (GDPR 제15~22조)</h2>
+  <p>앱은 개인을 식별할 수 있는 정보를 수집하지 않으므로 개별 열람·정정 대상 정보를 보유하지 않습니다.
+    기기에 저장된 정보는 앱에서 수정하거나 앱 삭제로 즉시 삭제할 수 있습니다. 그 밖의 문의는 12항의 연락처로 요청하실 수 있습니다.</p>
+
+  <h2>8. 이용자 선택</h2>
+  <ul>
+    <li>알림: 앱의 내 정보 &gt; 알림 또는 기기의 앱 알림 설정에서 끌 수 있습니다.</li>
+    <li>내 조건: 각 항목을 건너뛰어도 앱을 사용할 수 있습니다(건너뛴 항목은 맞춤 판정에서 제외).</li>
+  </ul>
+
+  <h2>9. 아동의 개인정보</h2>
+  <p>앱은 만 14세 미만 아동을 대상으로 하지 않으며 아동의 개인정보를 의도적으로 수집하지 않습니다.</p>
+
+  <h2>10. 정보의 정확성 및 정부 기관과의 관계</h2>
+  <p>앱은 <b>정부·공공기관이 운영하거나 대표하는 서비스가 아니며</b>, 공공데이터를 활용한 민간 앱입니다.
+    지원금 정보의 출처는 행정안전부 「대한민국 공공서비스(혜택) 정보」
+    (<a href="https://www.data.go.kr/data/15113968/openapi.do">공공데이터포털 15113968</a>,
+    <a href="https://www.gov.kr/portal/rcvfvrSvc/main">정부24 보조금24</a>)입니다.
+    맞춤 결과는 입력한 조건과 공개된 지원 조건을 비교한 참고 정보이며 정확성·완전성·최신성을 보증하지 않습니다.
+    실제 자격·금액·신청 기간은 담당 기관의 공고와 심사로 결정되니 신청 전에 원문과 기관 안내를 꼭 확인하시기 바랍니다.</p>
+
+  <h2>11. 방침 변경</h2>
+  <p>본 방침이 변경되면 이 페이지에 변경 내용과 시행일을 게시합니다.</p>
+
+  <h2>12. 문의 및 관리자</h2>
+  <ul>
+    <li>개발자: Rim N Hoff</li>
+    <li>이메일: <a href="mailto:jinrakko933@gmail.com">jinrakko933@gmail.com</a></li>
+  </ul>
+</section>
+
+<section id="en">
+  <h1>Privacy Policy</h1>
+  <p class="muted">App: Naradon Alrimi (Android) · Effective: December 10, 2026</p>
+  <p>
+    Naradon Alrimi (the "App") organizes the "Public Service (Benefit) Information" published by the Korean Ministry of
+    the Interior and Safety on the Public Data Portal, and helps users find government benefits that match the conditions they enter.
+    The App has no sign-up or login and does not collect personally identifiable information such as your name, contact details, or national ID.
+  </p>
+
+  <h2>1. Information We Process</h2>
+  <ul>
+    <li><b>Your conditions</b> (birth year, gender, region, household size, income bracket, applicable situations, etc.),
+      <b>saved benefits, notification settings, and theme</b> are stored <b>only on your device</b>. Matching is performed on the device,
+      and this information is never sent to our servers.</li>
+    <li><b>Downloading public data</b>: benefit lists, texts, and details are downloaded from a Google Cloud (Firebase) server operated by the developer.
+      As with any internet request, your IP address, request time, and the requested benefit ID may appear in server access logs.
+      These logs are used only to operate the service and diagnose errors, and are not linked to your conditions.</li>
+    <li><b>Notifications</b>: deadline and new-match notifications are checked on the device once a day and shown locally.
+      No push token is issued or registered on a server.</li>
+    <li><b>App rating</b>: the App may show the Google Play in-app review window; reviews are handled by Google Play and the App cannot see them.</li>
+    <li><b>Support emails</b>: the address and content of emails you send are used only to reply.</li>
+  </ul>
+
+  <h2>2. Purposes and Legal Bases (GDPR Art. 6)</h2>
+  <ul>
+    <li>Providing the service (delivering public data) — performance of a contract or legitimate interests (Art. 6(1)(b), (f))</li>
+    <li>Diagnostics and abuse prevention — legitimate interests (Art. 6(1)(f))</li>
+    <li>Answering inquiries — processing at your request (Art. 6(1)(b))</li>
+  </ul>
+
+  <h2>3. Advertising and Payments</h2>
+  <p>The current version contains no ads and no in-app purchases. If ads are introduced, this policy will be updated first with a new effective date.</p>
+
+  <h2>4. Third-Party Services (Recipients)</h2>
+  <ul>
+    <li>Google Firebase / Google Cloud (public data delivery, server operation) —
+      <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a></li>
+    <li>Google Play (distribution, in-app review) — <a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
+  </ul>
+  <p>We do not sell or otherwise provide your information to third parties beyond the purposes above.</p>
+
+  <h2>5. International Data Transfers</h2>
+  <p>The third parties above (Google) may process data outside the Republic of Korea (for example, in the United States).
+    Such transfers rely on lawful safeguards such as the EU Standard Contractual Clauses.</p>
+
+  <h2>6. Retention and Deletion</h2>
+  <ul>
+    <li>On-device conditions, saved benefits, and settings: changed via "Edit my conditions" in the App, and deleted when you uninstall the App.</li>
+    <li>Server access logs: deleted after Google Cloud's default log retention period (typically 30 days).</li>
+    <li>Support emails: deleted promptly after the inquiry is resolved.</li>
+  </ul>
+
+  <h2>7. Your Rights (GDPR Arts. 15–22)</h2>
+  <p>Because the App does not collect personally identifiable information, we hold no records subject to individual access or rectification.
+    Data on your device can be edited in the App or removed by uninstalling it. For other inquiries, please contact us using the details in Section 12.</p>
+
+  <h2>8. Your Choices</h2>
+  <ul>
+    <li>Notifications: turn them off in the App (My info &gt; Notifications) or in your device's app notification settings.</li>
+    <li>Conditions: you may skip any item and still use the App (skipped items are excluded from matching).</li>
+  </ul>
+
+  <h2>9. Children's Privacy</h2>
+  <p>The App is not directed to children under 14, and we do not knowingly collect personal information from children.</p>
+
+  <h2>10. Accuracy and Relationship with Government</h2>
+  <p>The App is <b>not operated by and does not represent any government or public agency</b>; it is a private app that uses public data.
+    The source of benefit information is the Ministry of the Interior and Safety's "Public Service (Benefit) Information"
+    (<a href="https://www.data.go.kr/data/15113968/openapi.do">Public Data Portal 15113968</a>,
+    <a href="https://www.gov.kr/portal/rcvfvrSvc/main">Gov24 Subsidy24</a>).
+    Match results are reference information comparing your conditions with published eligibility criteria, and we do not guarantee
+    their accuracy, completeness, or timeliness. Actual eligibility, amounts, and application periods are determined by the responsible
+    agency, so please check the original notice and agency guidance before applying.</p>
+
+  <h2>11. Changes to This Policy</h2>
+  <p>If this policy changes, we will post the changes and the new effective date on this page.</p>
+
+  <h2>12. Contact</h2>
+  <ul>
+    <li>Developer: Rim N Hoff</li>
+    <li>Email: <a href="mailto:jinrakko933@gmail.com">jinrakko933@gmail.com</a></li>
+  </ul>
+</section>
+
+<script>
+function setLang(l){
+  document.getElementById('ko').classList.toggle('active', l==='ko');
+  document.getElementById('en').classList.toggle('active', l==='en');
+  document.getElementById('btn-ko').classList.toggle('active', l==='ko');
+  document.getElementById('btn-en').classList.toggle('active', l==='en');
+}
+setLang((navigator.language||'ko').toLowerCase().startsWith('ko') ? 'ko' : 'en');
+</script>
+</body>
+</html>
